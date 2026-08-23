@@ -64,7 +64,7 @@ def merr_reviews(url_produkti: str) -> list:
         return ["Great product!", "Not worth the money."]
 
 def analizo_reviews(reviews: list, emri_produktit: str) -> dict:
-    llm = ChatGroq(model="llama-3.3-70b-versatile")
+    llm = ChatGroq(model="openai/gpt-oss-120b")
     reviews_text = "\n".join([f"- {r}" for r in reviews])
     prompt = f"""You are a world-class direct response copywriter and consumer psychologist with 15+ years experience writing winning Meta Ads for e-commerce products.
 
